@@ -1,0 +1,46 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.env/
+.env.local
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Monitoring data (动态生成，不应提交)
+.ops_monitor/monitor_data.json
+.ops_monitor/alerts.json
+.ops_monitor/reports/*.json
+
+# Environment variables (敏感信息)
+.env
+.env.production
+
+# Testing files
+test_*.py
+*.test.py
+
+# Temporary files
+*.tmp
+*.temp
+stru.txt

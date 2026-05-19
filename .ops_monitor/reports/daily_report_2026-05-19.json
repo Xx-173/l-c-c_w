@@ -1,0 +1,23 @@
+{
+  "date": "2026-05-19",
+  "generated_at": "2026-05-19T17:36:01.518008",
+  "servers": {
+    "主机": {
+      "avg_cpu": 7.0,
+      "avg_mem": 78.3,
+      "avg_disk": 60.4,
+      "max_cpu": 7.0,
+      "max_mem": 78.3,
+      "total_alerts": 0,
+      "data_points": 1
+    }
+  },
+  "summary": {
+    "total_servers": 1,
+    "total_alerts": 0,
+    "avg_cpu": 7.0,
+    "avg_mem": 78.3,
+    "avg_disk": 60.4,
+    "problem_servers": []
+  }
+}

@@ -1,0 +1,11 @@
+# 开发依赖
+pytest>=8.0.0
+pytest-cov>=4.0.0
+black>=24.0.0
+flake8>=7.0.0
+mypy>=1.8.0
+ipython>=8.20.0
+
+# 文档生成
+sphinx>=7.2.0
+sphinx-rtd-theme>=2.0.0
